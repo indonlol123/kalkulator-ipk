@@ -83,3 +83,7 @@ Artinya hampir semua mata kuliah harus dapat A.
 ## Lisensi
 
 MIT — lihat `LICENSE`.
+
+## Versi Android
+
+Kalkulator IPK juga tersedia sebagai aplikasi Android. Unduh APK dari [GitHub Releases](https://github.com/indonlol123/kalkulator-ipk/releases/latest), lalu pasang berkas `kalkulator-ipk-v1.0.0.apk`. Kode sumber Android dan cara build ulang ada di folder [`android/`](android/).
